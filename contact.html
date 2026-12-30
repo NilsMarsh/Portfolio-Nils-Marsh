@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Portfolio BUT2 GEII parcours AII">
+  <title>Me contacter | Portfolio BUT2 AII</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="wrap"><a class="brand" href="index.html">PORTFOLIO<span>.</span></a>
+      <div class="links">
+        <a class="" href="index.html">Accueil</a>
+        <a class="" href="profil.html">Profil</a>
+        <a class="" href="projets.html">Projets</a>
+        <a class="" href="concevoir.html">Concevoir</a>
+        <a class="" href="verifier.html">Vérifier</a>
+        <a class="" href="maintenir.html">Maintenir</a>
+        <a class="" href="integrer.html">Intégrer</a>
+        <a class="" href="autoevaluation.html">Autoévaluation</a>
+        <a class="active" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <h1>Me contacter</h1>
+    <p class="lead">Pour échanger au sujet de mon parcours, de mes projets ou d'une opportunité de stage / alternance.
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h2>Nils MARSH</h2>
+        <p>Étudiant BUT2 GEII · Parcours AII</p>
+        <p></p>Cergy<br>nilsmarsh.06@gmail.com<br><a href="https://www.linkedin.com/in/nils-marsh" class="lien">www.linkedin.com/in/nils-marsh</a></p>
+      </div>
+      <div class="card">
+        <h2>Message</h2>
+        <form id="mail"><label>Nom</label><input id="nom" required><label>E-mail</label><input id="email" type="email"
+            required><label>Message</label><textarea id="msg" required></textarea><button class="btn"
+            type="submit">Préparer un e-mail</button></form>
+        <p class="muted">Le bouton ouvre le logiciel de messagerie. Il n'envoie pas de message automatiquement.</p>
+      </div>
+    </div>
+    <script>
+      document.getElementById("mail").addEventListener("submit", e => {
+        e.preventDefault();
+        const s = encodeURIComponent("Contact depuis mon portfolio BUT2 AII");
+        const b = encodeURIComponent("Bonjour,\n\n" + document.getElementById("nom").value + "\n" + document.getElementById("email").value + "\n\n" + document.getElementById("msg").value);
+        location.href = "mailto:[adresse-a-remplacer]?subject=" + s + "&body=" + b
+      })
+    </script>
+  </main>
+  <footer>
+    <div class="wrap">Portfolio · BUT2 GEII · Automatisme et Informatique Industrielle (AII)</div>
+  </footer>
+</body>
+
+</html>

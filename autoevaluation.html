@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Portfolio BUT2 GEII parcours AII">
+  <title>Mon autoévaluation | Portfolio BUT2 AII</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+  <header>
+    <nav class="wrap"><a class="brand" href="index.html">PORTFOLIO<span>.</span></a>
+      <div class="links">
+        <a class="" href="index.html">Accueil</a>
+        <a class="" href="profil.html">Profil</a>
+        <a class="" href="projets.html">Projets</a>
+        <a class="" href="concevoir.html">Concevoir</a>
+        <a class="" href="verifier.html">Vérifier</a>
+        <a class="" href="maintenir.html">Maintenir</a>
+        <a class="" href="integrer.html">Intégrer</a>
+        <a class="active" href="autoevaluation.html">Autoévaluation</a>
+        <a class="" href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <h1>Mon autoévaluation</h1>
+    <p class="lead">Cette page me permet de me positionner sur les apprentissages critiques du référentiel et de
+      préparer la présentation de mes preuves. Les choix sont modifiables.</p>
+    <div class="card">
+      <p><strong>Échelle :</strong> Non traité · Insuffisant · À améliorer · Acquis · Maîtrisé · Expert.</p>
+      <p>Pour chaque apprentissage critique, sélectionne ton niveau actuel. Justifie ensuite ton choix avec une
+        situation et une preuve concrète.</p>
+    </div>
+    <div id="ratings" class="grid"></div>
+    <div class="actions"><button class="btn" id="export">Exporter mon autoévaluation (.json)</button><button
+        class="btn alt" id="reset">Réinitialiser</button>
+      </div>
+    <script>
+      const data = [
+        ["Concevoir · Niveau 2", ["Proposer des solutions techniques liées à l'analyse fonctionnelle", "Dérisquer les solutions techniques retenues"]],
+        ["Vérifier · Niveau 2", ["Identifier les tests et mesures nécessaires à la validation", "Certifier le fonctionnement d'un nouvel équipement"]],
+        ["Maintenir · Niveau 1", ["Exécuter l'entretien et le contrôle selon une procédure", "Réaliser une opération de maintenance", "Diagnostiquer un dysfonctionnement", "Identifier la cause racine d'un dysfonctionnement"]],
+        ["Intégrer · AII · Niveau 1", ["Appliquer la procédure d'installation d'un système", "Exécuter la mise en service en respectant la procédure"]]
+      ],
+        levels = ["Non traité", "Insuffisant", "À améliorer", "Acquis", "Maîtrisé", "Expert"],
+        key = "but2aii-ratings";
+      const root = document.getElementById("ratings");
+      let state = {};
+      data.forEach((group, i) => {
+        const card = document.createElement("section");
+        card.className = "card";
+        card.innerHTML = "<h2>" + group[0] + "</h2>";
+        group[1].forEach((item, j) => {
+          const id = i + "-" + j;
+          const lab = document.createElement("label");
+          lab.textContent = item;
+          const sel = document.createElement("select");
+          sel.dataset.id = id;
+          levels.forEach(v => {
+            const o = document.createElement("option");
+            o.textContent = v;
+            sel.appendChild(o)
+          });
+          sel.addEventListener("change", save);
+          card.append(lab, sel)
+        });
+        root.append(card)
+      });
+      try {
+        state = JSON.parse(localStorage.getItem(key) || "{}")
+      } catch (e) {
+        state = {}
+      }
+
+      function load() {
+        document.querySelectorAll("select[data-id]").forEach(s => s.value = state[s.dataset.id] || levels[0])
+      }
+
+      function save() {
+        document.querySelectorAll("select[data-id]").forEach(s => state[s.dataset.id] = s.value);
+        localStorage.setItem(key, JSON.stringify(state))
+      }
+      load();
+      document.getElementById("export").onclick = () => {
+        save();
+        const b = new Blob([JSON.stringify({
+          date: new Date().toLocaleDateString("fr-FR"),
+          autoEvaluation: state
+        }, null, 2)], {
+          type: "application/json"
+        });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(b);
+        a.download = "auto-evaluation-AII.json";
+        a.click();
+        URL.revokeObjectURL(a.href)
+      };
+      document.getElementById("reset").onclick = () => {
+        if (confirm("Réinitialiser les choix ?")) {
+          state = {};
+          save();
+          load()
+        }
+      };
+    </script>
+  </main>
+  <footer>
+    <div class="wrap">Portfolio · BUT2 GEII · Automatisme et Informatique Industrielle (AII)</div>
+  </footer>
+</body>
+
+</html>
