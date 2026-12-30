@@ -1,13 +1,14 @@
 :root {
-  --bg: #1f1b1b;
-  --panel: #121212;
-  --text: #edf4ff;
-  --muted: #a9b8ce;
-  --line: #8c8f95;
-  --cyan: #2a6e8e;
+  --bg: #121212;
+  --panel: #1f1b1b;
+  --text: #fff2edef;
+  --muted: #fff2eda8;
+  --line: #a56344;
+  --cyan: #8e452a;
   --orange: #ffb36b;
   --green: #8ce0b1;
-  --yellow: #edda75
+  --yellow: #edda75;
+  --project: #221b1c;
 }
 
 * {
@@ -39,7 +40,7 @@ header {
   position: sticky;
   top: 0;
   z-index: 5;
-  background: #0b0909;
+  background: #272323;
   border-bottom: 1px solid var(--line);
   backdrop-filter: blur(12px)
 }
@@ -126,7 +127,40 @@ p {
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 18px;
-  padding: 22px
+  padding: 22px;
+  margin-top: 22px
+}
+
+.project {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 22px;
+  margin-top: 22px
+}
+
+.project-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background: var(--panel);
+  padding: px;
+  gap: 10px;
+  margin-top: 22px
+}
+
+.project-text {
+  background: var(--project);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 22px;
+  margin-top: px
+}
+
+.project-visual {
+  background: var(--project);
+  border: 1px dashed var(--line);
+  padding: 22px;
+  margin-top: px
 }
 
 .card p:last-child {
@@ -169,7 +203,7 @@ p {
 .lien {
   font-style: italic;
   text-decoration: underline;
-  text-decoration-color: #2563eb;
+  text-decoration-color: #eb9c257a;
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
 }
