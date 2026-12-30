@@ -4,6 +4,7 @@
   --text: #fff2edef;
   --muted: #fff2eda8;
   --line: #a56344;
+  --muted-line: #a563444d;
   --cyan: #8e452a;
   --orange: #ffb36b;
   --green: #8ce0b1;
@@ -153,14 +154,30 @@ p {
   border: 1px solid var(--line);
   border-radius: 10px;
   padding: 22px;
-  margin-top: px
+  margin-top: 0px
 }
 
 .project-visual {
   background: var(--project);
   border: 1px dashed var(--line);
   padding: 22px;
-  margin-top: px
+  margin-top: 0px;
+  
+}
+
+.project-visual-item {
+  background: var(--panel);
+  border: 1px solid var(--muted-line);
+  border-radius: 18px;
+  padding: 22px;
+  margin-top: 22px
+}
+
+.project-visual-item figcaption {
+  color: var(--muted);
+  font-size: .85rem;
+  line-height: 1.4;
+  margin-top: 8px
 }
 
 .card p:last-child {
