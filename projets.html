@@ -28,112 +28,147 @@
     <p class="lead">Cette page rassemble les réalisations de ma formation. Chaque projet est associé aux
       compétences et aux apprentissages critiques qu'il permet d'illustrer.</p>
     <div class="menu-telescopique">
-    <details>
-      <summary>Carte thermomètre</summary>      
-      <div class="project">
-        <div class="project-content">
-          <div class="project-text">
-            <p><strong>Contexte :</strong> Concevoir et usiner un capteur de température relié via un
-              connecteur 9 broches à une carte STM32 Nucleo L432KC pour transmettre la mesure au format JSON
-              vers l'IHM PC</p>
-            <p><strong>Démarche et outils :</strong> Proteus, soudure, etc. Plus de détails dans le dossier de fabrication
-            </p>
-            <p><strong>Contraintes techniques :</strong>
-            <ul>
-              <li>Plage de mesure : 0 à 30°C</li>
-              <li>Capteur : jonction PN (diode 1N4148)</li>
-              <li>Alimentation : mono-tension 0–3,3 V</li>
-              <li>Sortie : tension proportionnelle à la température (exemple : 25°C → 2,5 V) </li>
-              <li>Liaison avec la carte microcontrôleur : connecteur 9 broches mâle</li>
-            </ul>
-            </p>
-            <p><strong>Résultats :</strong> Précisés dans le rapport de test</p>
-            <p><strong>Compétences liées :</strong> Concevoir / Vérifier</p>
-            <p><strong>Documents :</strong> Les dossiers de fabrication et rapports de test sont sur ce
-              <a class="lien"
-                href="https://drive.google.com/drive/folders/1Hx3TL_UId_L59Ufo25q74_cwmHQbZ-Qs?usp=drive_link">dossier</a>
-              en PDF
-            </p>
-          </div>
-          <div class="project-visual">
-            <div class="project-visual-item">
-              <figure style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
-                <img src="Images/typontemperature.png" alt="Typon de la carte de thermomètre sur Proteus"
-                  style="max-width: 300px; height: auto;">
-                <figcaption>Typon de la carte de thermomètre sur Proteus</figcaption>
-              </figure>
+      <details>
+        <summary>Carte thermomètre</summary>
+        <div class="project">
+          <div class="project-content">
+            <div class="project-text">
+              <p><strong>Contexte :</strong> Concevoir et usiner un capteur de température relié via un
+                connecteur 9 broches à une carte STM32 Nucleo L432KC pour transmettre la mesure au format JSON
+                vers l'IHM PC</p>
+              <p><strong>Démarche et outils :</strong> Proteus, soudure, etc. Plus de détails dans le dossier de
+                fabrication
+              </p>
+              <p><strong>Contraintes techniques :</strong>
+              <ul>
+                <li>Plage de mesure : 0 à 30°C</li>
+                <li>Capteur : jonction PN (diode 1N4148)</li>
+                <li>Alimentation : mono-tension 0–3,3 V</li>
+                <li>Sortie : tension proportionnelle à la température (exemple : 25°C → 2,5 V) </li>
+                <li>Liaison avec la carte microcontrôleur : connecteur 9 broches mâle</li>
+              </ul>
+              </p>
+              <p><strong>Résultats :</strong> Précisés dans le rapport de test</p>
+              <p><strong>Compétences liées :</strong> Concevoir / Vérifier</p>
+              <p><strong>Documents :</strong> Les dossiers de fabrication et rapports de test sont sur ce
+                <a class="lien"
+                  href="https://drive.google.com/drive/folders/1Hx3TL_UId_L59Ufo25q74_cwmHQbZ-Qs?usp=drive_link">dossier</a>
+                en PDF
+              </p>
             </div>
-            <div class="project-visual-item">
-              <figure
-                style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
-                <img src="Images/architectureprojet.png" alt="Architecture du projet"
-                  style="max-width: 300px; height: auto;">
-                <figcaption>Architecture du projet</figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </div>
-    </details>
-    <details>
-      <summary>Carte luxmètre</summary>      
-      <div class="project">        
-        <div class="project-content">
-          <div class="project-text">
-            <p><strong>Contexte :</strong> Concevoir et usiner un capteur de luminosité relié via un
-              connecteur 9 broches à une carte STM32 Nucleo L432KC pour transmettre la mesure au format JSON
-              vers l'IHM PC</p>
-            <p><strong>Démarche et outils :</strong> Proteus, soudure, etc. Plus de détails dans le dossier de fabrication
-            </p>
-            <p><strong>Contraintes techniques :</strong>
-            <ul>
-              <li>Plage de mesure : 0 à 4000 lux</li>
-              <li>Capteur : photodiode BPX65</li>
-              <li>Alimentation : mono-tension 0–3,3 V</li>
-              <li>Sortie : tension étalonnée sur une courbe montrée dans la colonne d'illustrations </li>
-              <li>Liaison avec la carte microcontrôleur : connecteur 9 broches mâle</li>
-            </ul>
-            </p>
-            <p><strong>Résultats :</strong> Précisés dans le rapport de test</p>
-            <p><strong>Compétences liées :</strong> Concevoir / Vérifier</p>
-            <p><strong>Documents :</strong> Les dossiers de fabrication et rapports de test sont sur ce
-              <a class="lien"
-                href="https://drive.google.com/drive/folders/1Hx3TL_UId_L59Ufo25q74_cwmHQbZ-Qs?usp=drive_link">dossier</a>
-              en PDF
-            </p>
-          </div>
-          <div class="project-visual">
-            <div class="project-visual-item">
-              <figure
-                style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
-                <img src="Images/carteluminosite.png" alt="Photographie de la carte luxmètre"
-                  style="max-width: 300px; height: auto;">
-                <figcaption>Photographie de la carte luxmètre</figcaption>
-              </figure>
-            </div>
-            <div class="project-visual-item">
-              <figure
-                style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
-                <img src="Images/etalonnageluminosite.png" alt="Courbe d'étalonnage du capteur"
-                  style="max-width: 300px; height: auto;">
-                <figcaption>Courbe d'étalonnage du capteur</figcaption>
-              </figure>
+            <div class="project-visual">
+              <div class="project-visual-item">
+                <figure
+                  style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
+                  <img src="Images/typontemperature.png" alt="Typon de la carte de thermomètre sur Proteus"
+                    style="max-width: 300px; height: auto;">
+                  <figcaption>Typon de la carte de thermomètre sur Proteus</figcaption>
+                </figure>
+              </div>
+              <div class="project-visual-item">
+                <figure
+                  style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
+                  <img src="Images/architectureprojet.png" alt="Architecture du projet"
+                    style="max-width: 300px; height: auto;">
+                  <figcaption>Architecture du projet</figcaption>
+                </figure>
+              </div>
             </div>
           </div>
         </div>
-      </div>
-    </details>
-    <details>
-      <summary>Rétrofit d'un magasin vertical</summary>      
-      <div class="card">        
-        <p><strong>Contexte :</strong> Réaliser un rétrofit sur un système de magasin vertical, avec sa reprogramation
-          complète</p>
-        <p><strong>Démarche et outils :</strong> CODESYS, QElectrotech, etc. Plus de détails dans le <a
-            href="https://drive.google.com/file/d/1O9RMEr4Jw72ZGLMlulzNUGPhEPC1cuLf/view?usp=drive_link"
-            class="lien">compte-rendu</a>.</p>
-        <p><strong>Compétences liées :</strong> Concevoir / Vérifier / Intégrer / Maintenir</p>
-      </div>
-    </details>
+      </details>
+      <details>
+        <summary>Carte luxmètre</summary>
+        <div class="project">
+          <div class="project-content">
+            <div class="project-text">
+              <p><strong>Contexte :</strong> Concevoir et usiner un capteur de luminosité relié via un
+                connecteur 9 broches à une carte STM32 Nucleo L432KC pour transmettre la mesure au format JSON
+                vers l'IHM PC</p>
+              <p><strong>Démarche et outils :</strong> Proteus, soudure, etc. Plus de détails dans le dossier de
+                fabrication
+              </p>
+              <p><strong>Contraintes techniques :</strong>
+              <ul>
+                <li>Plage de mesure : 0 à 4000 lux</li>
+                <li>Capteur : photodiode BPX65</li>
+                <li>Alimentation : mono-tension 0–3,3 V</li>
+                <li>Sortie : tension étalonnée sur une courbe montrée dans la colonne d'illustrations </li>
+                <li>Liaison avec la carte microcontrôleur : connecteur 9 broches mâle</li>
+              </ul>
+              </p>
+              <p><strong>Résultats :</strong> Précisés dans le rapport de test</p>
+              <p><strong>Compétences liées :</strong> Concevoir / Vérifier</p>
+              <p><strong>Documents :</strong> Les dossiers de fabrication et rapports de test sont sur ce
+                <a class="lien"
+                  href="https://drive.google.com/drive/folders/1Hx3TL_UId_L59Ufo25q74_cwmHQbZ-Qs?usp=drive_link">dossier</a>
+                en PDF
+              </p>
+            </div>
+            <div class="project-visual">
+              <div class="project-visual-item">
+                <figure
+                  style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
+                  <img src="Images/carteluminosite.png" alt="Photographie de la carte luxmètre"
+                    style="max-width: 300px; height: auto;">
+                  <figcaption>Photographie de la carte luxmètre</figcaption>
+                </figure>
+              </div>
+              <div class="project-visual-item">
+                <figure
+                  style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
+                  <img src="Images/etalonnageluminosite.png" alt="Courbe d'étalonnage du capteur"
+                    style="max-width: 300px; height: auto;">
+                  <figcaption>Courbe d'étalonnage du capteur</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+      <details>
+        <summary>Rétrofit d'un magasin vertical</summary>
+        <div class="project">
+          <div class="project-content">
+            <div class="project-text">
+              <p><strong>Contexte :</strong> Réaliser le rétrofit d'un système de magasin vertical, avec sa
+                reprogramation complète. Le nouvel automate que nous installons est un WAGO PFC200, connecté à plusieurs cartes
+                entrées/sorties. Le système dispose aussi d'une IHM qui permet de visualiser et contrôler l'état de la machine.</p>
+              <p><strong>Démarche et outils :</strong> CODESYS, QElectrotech, etc. Plus de détails dans le <a
+                  href="https://drive.google.com/file/d/1O9RMEr4Jw72ZGLMlulzNUGPhEPC1cuLf/view?usp=drive_link"
+                  class="lien">compte-rendu</a>.
+              </p>
+              <p><strong>Étapes du projet :</strong>
+              <ul>
+                <li>Conception d'une visualisation de test et de maintenance pour l'IHM afin de vérifier le bon fonctionnement des composants du système</li>
+                <li>Mise à jour des schémas électriques pour le nouvel automate</li>
+                <li>Programmation de l'initialisation de la machine avec la fermeture de la porte, la mise en Position d'Origine Machine, et la mise à jour dans l'IHM de la correspondance panier-nacelle</li>
+              </ul>
+              </p>
+              <p><strong>Résultats :</strong> Précisés dans le compte-rendu</p>
+              <p><strong>Compétences liées :</strong> Concevoir / Vérifier / Intégrer / Maintenir</p>
+            </div>
+            <div class="project-visual">
+              <div class="project-visual-item">
+                <figure
+                  style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
+                  <img src="Images/IHMsaeS3.png" alt="Mode maintenance de l'IHM"
+                    style="max-width: 400px; height: auto;">
+                  <figcaption>Mode maintenance de l'IHM</figcaption>
+                </figure>
+              </div>
+              <div class="project-visual-item">
+                <figure
+                  style="margin: 0 auto; display: flex; flex-direction: column; align-items: center; text-align: center;">
+                  <img src="Images/magasin_vertical.png" alt="Image du système de magasin vertical"
+                    style="max-width: 300px; height: auto;">
+                  <figcaption>Image du système de magasin vertical</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
     </div>
   </main>
   <footer>

@@ -124,8 +124,16 @@ p {
   margin-top: 26px
 }
 
-.card {
+.big-item {
   background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 22px;
+  margin-top: 22px
+}
+
+.card {
+  background: var(--project);
   border: 1px solid var(--line);
   border-radius: 18px;
   padding: 22px;
