@@ -1,6 +1,7 @@
 :root {
   --bg: #121212;
   --panel: #1f1b1b;
+  --muted-panel: #1f1b1bae;
   --text: #fff2edef;
   --muted: #fff2eda8;
   --line: #a56344;
@@ -8,7 +9,7 @@
   --ocre: #8e452a;
   --orange: #f09845;
   --yellow: #f1b96a;
-  --green: #edcf75;  
+  --green: #edcf75;
   --project: #221b1c;
 }
 
@@ -124,6 +125,13 @@ p {
   margin-top: 26px
 }
 
+.grid3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 26px
+}
+
 .big-item {
   background: var(--panel);
   border: 1px solid var(--line);
@@ -170,7 +178,7 @@ p {
   border: 1px dashed var(--line);
   padding: 22px;
   margin-top: 0px;
-  
+
 }
 
 .project-visual-item {
@@ -207,7 +215,7 @@ p {
   background: var(--ocre);
   color: #07141d;
   font-weight: 800;
-  padding: 11px 16px;
+  padding: 8px 16px;
   border-radius: 11px;
   margin: 8px 8px 0 0;
   border: 0;
@@ -299,46 +307,45 @@ footer {
 }
 
 .menu-telescopique {
-      border: 2px solid var(--line);
-      border-radius: 6px;
-      overflow: hidden;
-    }
+  border: 2px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
 
-    details {
-      border-bottom: 2px solid var(--line);
-    }
+details {
+  border-bottom: 2px solid var(--line);
+}
 
-    details:last-child {
-      border-bottom: none;
-    }
+details:last-child {
+  border-bottom: none;
+}
 
-    summary {
-      padding: 30px 16px;
-      background-color: var(--panel);
-      cursor: pointer;
-      font-weight: bold;
-      list-style: none;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      transition: background-color 0.2s;
-    }
+summary {
+  padding: 30px 16px;
+  background-color: var(--panel);
+  cursor: pointer;
+  font-weight: bold;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.2s;
+}
 
-    summary:hover {
-      background-color: #5b5a5a;
-    }
+summary:hover {
+  background-color: #5b5a5a;
+}
 
-    summary::after {
-      content: "+";
-      font-size: 1.2em;
-    }
+summary::after {
+  content: "+";
+  font-size: 1.2em;
+}
 
-    details[open] summary::after {
-      content: "−";
-    }
+details[open] summary::after {
+  content: "−";
+}
 
-    details[open] summary {
-      background-color: var(--project);
-      color: var(--text);
-    }
-
+details[open] summary {
+  background-color: var(--project);
+  color: var(--text);
+}
